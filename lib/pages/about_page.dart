@@ -69,7 +69,7 @@ class AboutPage extends StatelessWidget {
                 child: Padding(
                   padding: const EdgeInsets.all(20),
                   child: const Text(
-                    "I am a passionate Flutter & Android developer with experience "
+                    "I i  am a passionate Flutter & Android developer with experience "
                         "in building modern, user-friendly mobile apps. "
                         "My goal is to create impactful apps that solve real-life problems "
                         "and provide a seamless user experience.",
